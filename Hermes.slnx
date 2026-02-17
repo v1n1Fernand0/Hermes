@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="Hermes.Api/Hermes.Api.csproj" />
+  <Project Path="Hermes.Application/Hermes.Application.csproj" />
+  <Project Path="Hermes.Domain/Hermes.Domain.csproj" />
+  <Project Path="Hermes.Infrastructure/Hermes.Infrastructure.csproj" />
+  <Project Path="Hermes.Tests/Hermes.Tests.csproj" />
+  <Project Path="Hermes.Worker/Hermes.Worker.csproj" />
+</Solution>
